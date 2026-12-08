@@ -10,7 +10,7 @@ I'm a junior in the Honors College at the University of Delaware, studying Compu
 
 ## 🚀 Featured Projects
 
-### [Semester Planning Tool](https://github.com/UD-F26-CISC275/team-orange)
+### [Semester Planning Tool](https://ud-f26-cisc275.github.io/team-orange/#page=Overview&view=Course&course=CISC275)
 A team web app built for a real client in UD's CISC275 software engineering course. It helps instructors plan their semesters and helps students stay on top of coursework.
 - **Client-driven features:** Built the tools that copy a past semester's plan onto new dates, including a new-semester form, a UD calendar and days-off editor, and automatic placement of topics onto new class days around holidays
 - **Study feature:** Built the full study feature, where students make their own flashcards and quizzes, at the client's request to support self-regulated learning
