@@ -8,7 +8,7 @@ I'm a junior in the Honors College at the University of Delaware, studying Compu
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
 ### [Semester Planning Tool](https://github.com/UD-F26-CISC275/team-orange)
 A team web app built for a real client in UD's CISC275 software engineering course. It helps instructors plan their semesters and helps students stay on top of coursework.
@@ -23,6 +23,13 @@ A working command-line shell written in C that reads user input, finds programs 
 - Manages processes with `fork`, `execve`, and `waitpid`
 - Adds built-in commands, wildcard expansion, and signal handling
 
+### More Projects
+| Project | What it is | Built with | Link |
+| --- | --- | --- | --- |
+| Snake on Raspberry Pi Sense HAT | Joystick-controlled Snake game on an LED matrix, using event-driven code that talks directly to the hardware | C · Raspberry Pi | [Code](https://github.com/johnrellahIII/snake-sensehat-game) |
+| Chess-Like Strategy Game | Fully playable turn-based board game with multiple piece types, custom abilities, dynamic scoring, and a GUI, built with object-oriented design | TypeScript · HTML | [▶️ Play it](https://ud-f25-cisc181.github.io/final-project-submission-johnrellahIII/) |
+| FitnessBuddy | Fitness app with account creation, BMI calculation, nutrition lookup, and workout logging | Python · Drafter | [▶️ Try it](https://ud-s25-cs1.github.io/cs1-website-s25-johnrellahIII/) |
+
 ---
 
 ## 🛠️ Tech I Use
@@ -31,4 +38,4 @@ TypeScript · JavaScript · React · Python · C++ · C · HTML/CSS · ARM64 Ass
 ---
 
 ## 🤝 Let's Connect
-[LinkedIn](https://www.linkedin.com/in/johnrellahiii/) · [johnrellah13@gmail.com]
+[LinkedIn](https://www.linkedin.com/in/johnrellahiii/) · [johnrellah13@gmail.com](mailto:johnrellah13@gmail.com)
